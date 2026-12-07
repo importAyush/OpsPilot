@@ -91,7 +91,7 @@ kubectl get svc kube-prometheus-stack-prometheus -n monitoring
 Run the deploy script. It will:
 - Verify the Lambda functions and IAM role exist
 - Set Lambda timeouts to 30s and add Bedrock invoke permissions
-- Create the Bedrock Agent (`aiops-assistant`) with the Kira system prompt
+- Create the Bedrock Agent (`aiops-assistant`) with the OpsPilot system prompt
 - Attach all 3 action groups with their OpenAPI schemas
 - Prepare the agent
 
@@ -106,7 +106,7 @@ At the end, the script prints your **Agent ID** — keep it for the next step.
 
 ## Step 5: (Optional) Generate Sample Data
 
-Populate CloudWatch Logs with realistic error scenarios to test Kira:
+Populate CloudWatch Logs with realistic error scenarios to test OpsPilot:
 
 ```bash
 python3 scripts/generate_sample_data.py --region us-east-1
@@ -169,7 +169,7 @@ aiops-assistant/
 
 ---
 
-## Sample Questions to Ask Kira
+## Sample Questions to Ask OpsPilot
 
 - Why are we seeing 503 errors in the last hour?
 - Is CPU usage high across the boutique services?
